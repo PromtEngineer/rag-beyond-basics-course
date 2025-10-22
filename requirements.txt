@@ -1,5 +1,6 @@
 langchain_community
-langchain
+langchain>=0.3.0
+langchain-ibm
 loguru
 rich
 sentence-transformers==2.3.0
@@ -11,6 +12,8 @@ matplotlib
 argparse
 langchain-openai
 pymupdf
+docling
 streamlit
 cohere
 openai
+ibm-watsonx-ai
